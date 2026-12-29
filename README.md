@@ -6,13 +6,13 @@
 
 That surprising outcome is called **benign overfitting**. I explored it through a collaborative research poster on linear support vector machines (SVMs).
 
-## The intuition
+## Intuition
 
 Each observation contains a shared signal and its own random noise. In high dimensions, the noise vectors of different observations can point in nearly perpendicular directions. This is called **near-orthogonality**.
 
 The noise in a new observation is then unlikely to align closely with the noise the classifier memorized during training. That memorized noise can have little influence on the new prediction, leaving the shared signal to guide it.
 
-## What I learned
+## Findings
 
 In our simulations, each label had a 20% chance of being flipped. That set a **20% noise floor** for test error. We varied α, which controls how often extreme noise values occur.
 
